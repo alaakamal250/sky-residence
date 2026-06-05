@@ -1,0 +1,11 @@
+{
+  "name": "sky-residence",
+  "version": "1.0.0",
+  "description": "Sky Residence - Luxury Apartments Alexandria",
+  "scripts": {
+    "start": "npx serve . -p ${PORT:-3000} -s"
+  },
+  "dependencies": {
+    "serve": "^14.2.3"
+  }
+}
